@@ -21,7 +21,7 @@ jobs:
     steps:
       - name: Get code
         uses: actions/checkout@v5
-      - name: Install dependencies
+      - name: Install dependenciess
         run: npm ci
       - name: Build websites
         run: npm run build

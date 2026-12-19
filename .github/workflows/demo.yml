@@ -29,7 +29,7 @@ jobs:
         run: npm run build
       - name: Publish JS filename
         id: publish-op
-        run: find dist/assets/*.js -type f -execdir echo 'script-file-output={}' >> $GITHUB_OUTPUT';'
+        run: find dist/assets/*.js -type f -execdir echo 'script-file-output={}' >> $GITHUB_OUTPUT ';'
       - name: Upload artifacts
         uses: actions/upload-artifact@v5
         with:

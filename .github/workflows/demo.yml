@@ -25,7 +25,7 @@ jobs:
         run: npm ci
       - name: Build websitess
         run: npm run build
-      - name: Upload Artifactss
+      - name: Upload Artifactsss
         uses: actions/upload-artifact@v5
         with:
           name: dist-files

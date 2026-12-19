@@ -15,7 +15,7 @@ jobs:
         run: npm run lint
       - name: Test code
         run: npm run test
-      - name: Upload Artifacts
+      - name: Upload Artifactss
         uses: actions/upload-artifact@v3
         with:
           name: dist-files

@@ -23,9 +23,9 @@ jobs:
         uses: actions/checkout@v5
       - name: Install dependencies
         run: npm ci
-      - name: Build websitess
+      - name: Build websites
         run: npm run build
-      - name: Upload Artifactsss
+      - name: Upload artifacts
         uses: actions/upload-artifact@v5
         with:
           name: dist-files
